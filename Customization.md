@@ -26,3 +26,9 @@ large_text = 'This shows when you hover over an image!'
 details = '{status} {song}'
 state = 'By {artist} on {album}'
 ```
+
+## Applying changes
+
+To apply your changes, save the file and then open AppleMusicRP.
+
+Make sure AppleMusicRP is not running while editing the config as this might lead to corruption
