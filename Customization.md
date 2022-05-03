@@ -31,4 +31,4 @@ state = 'By {artist} on {album}'
 
 To apply your changes, save the file and then open AppleMusicRP.
 
-Make sure AppleMusicRP is not running while editing/saving the config as this might lead to corruption
+Make sure AppleMusicRP is not running (or at least that you don't toggle anything in the app) while editing/saving the config as this might lead to corruption
