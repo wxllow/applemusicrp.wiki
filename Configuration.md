@@ -1,4 +1,4 @@
-Starting from 3.2.0 and later, AppleMusicRP allows you to customize how your status is displayed by editing the config file.
+Starting from 3.2.0 and later, AppleMusicRP allows you to customize information such as how your status is displayed by editing the config file.
 
 ## Finding the config file
 
@@ -10,7 +10,9 @@ On macOS, the config file should be at `~/Library/Application Support/AppleMusic
 
 On Windows, the config file should be at `C:\Users\username\AppData\Local\wxllow\AppleMusicRP\config.toml`
 
-## Values
+## Customization 
+
+### Variables 
 
 | Name   | Description                       |
 |--------|-----------------------------------|
@@ -19,12 +21,20 @@ On Windows, the config file should be at `C:\Users\username\AppData\Local\wxllow
 | artist | The artist(s) of the playing song |
 | album  | The album of the playing song     |
 
-## Example Syntax
+### Example
 
 ```toml
 large_text = 'This shows when you hover over an image!'
 details = '{status} {song}'
 state = 'By {artist} on {album}'
+```
+
+## Client ID
+
+### Example
+
+```toml
+client_id = "123456"
 ```
 
 ## Applying changes
